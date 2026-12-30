@@ -1,0 +1,24 @@
+---
+description: Editorial Refractive Glass + Aurora + Claro/Phenomenon interactive HTML presentation builder (1280x720 single-file GSAP decks with Dark/Light mode and headless browser QA)
+globs:
+  - "**/*deck*.html"
+  - "**/*slides*.html"
+  - "**/*presentation*.html"
+  - "**/STORYBOARD.md"
+alwaysApply: false
+---
+
+# Glass Deck Studio (Cursor Rule)
+
+When creating, editing, or polishing an interactive HTML slide deck:
+
+1. **Zero AI-Slop Chrome:** Never generate fake macOS traffic lights, terminal title bars, bottom status bars, flat 4-sided neon borders, or paragraph-heavy walls of text. Keep top navigation to a minimal floating glass emblem pill (left) + `← 01/N →` capsule + icon-only Lightbulb/Moon Dark–Light toggle (right).
+2. **Lit Refractive Glass Materiality:** Use directional top-left specular gradient rims (`::before` with `mask-composite: exclude`), top-left internal radial light blooms on active/accent cards, a 2.4% inline SVG `fractalNoise` film-grain overlay, and radial-masked dot grids.
+3. **Seamless Aurora Backlight:** Use tilted elongated aurora ribbons with pure `filter: blur(118px)` and `mix-blend-mode: screen` (dark mode), decoupled into inner continuous `@keyframes` drift and outer per-act GSAP parallax. Never use unblurred `radial-gradient` inside a sharp `border-radius: 50%` box.
+4. **Spatial Motion & Signature Patterns:**
+   - Spatial exit–enter cross-dissolve (`display: none` when inactive, `.leaving` during `0.26s` exit, `clearProps` on settle, `skipExit` on `?slide=N` deep-links).
+   - 3-beat header cadence (`eyebrow` → blur-to-sharp `h2` → right badge pop).
+   - Phenomenon expanding horizontal accordion (GPU `transform: scale()` on title + locked `.acc-body-inner` width for zero reflow jitter + oversized translucent numerals).
+   - Claro 3D frosted glass card stack (`perspective: 1200px`, bright frosted back-card rims, `rotateX(-8deg)` peel-away).
+   - Living micro-motion (SVG `<animateMotion>` signal beads, cursor `--mx/--my` specular spotlight, subtle zero-g hardware cutout levitation).
+5. **Mandatory Visual QA:** Wire `?slide=N&step=K&noanim=1&theme=dark|light`, render `1280×720` PNG screenshots via headless Chrome/Edge, and inspect them before calling the task done.
